@@ -41,6 +41,12 @@
     .tool-subtitle { display: block; margin-top: 4px; color: var(--muted); font-size: .82rem; }
     .arrow { margin-inline-start: auto; color: #98a2b3; font-size: 1.2rem; }
     footer { margin-top: 42px; color: #98a2b3; font-size: .76rem; text-align: center; }
+    .personal-tools { display: inline-block; }
+    .personal-tools summary { cursor: pointer; list-style: none; color: #a0a7b4; font-size: .68rem; }
+    .personal-tools summary::-webkit-details-marker { display: none; }
+    .personal-tools summary:hover, .personal-tools summary:focus-visible { color: #667085; }
+    .personal-link { display: inline-block; margin-top: 12px; padding: 9px 13px; color: #667085; background: #fff; border: 1px solid var(--line); border-radius: 10px; text-decoration: none; font-size: .8rem; }
+    .personal-link:hover { border-color: #c9d4ed; color: var(--accent); }
     @media (max-width: 620px) {
       .shell { width: min(100% - 28px, 480px); padding-top: 38px; }
       .grid { grid-template-columns: 1fr; gap: 10px; }
@@ -70,14 +76,6 @@
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
 
-        <a class="tool" href="https://github.com/itamarkin/neuro-assessment/blob/main/NeuroAssessment-0.6.0-alpha.html" target="_blank" rel="noopener noreferrer">
-          <span class="tool-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 2.8 8 7 10 4.2-2 7-5.5 7-10V6l-7-3Z"/><path d="M9 12h6M12 9v6"/></svg>
-          </span>
-          <span class="tool-copy"><span class="tool-title">Neuro Assessment</span><span class="tool-subtitle">Repository פרטי · דורש התחברות</span></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-
         <a class="tool" href="https://itamarkin.github.io/neuropsych_report_form/neuropsych_report_form.html" target="_blank" rel="noopener noreferrer">
           <span class="tool-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4V20a1 1 0 0 1-1 1H7a2 2 0 0 1-2-2V5.5a2 2 0 0 1 2-2Z"/><path d="M14 3.5V8h4M8.5 12h7M8.5 16h7"/></svg>
@@ -102,7 +100,12 @@
         </a>
       </div>
     </section>
-    <footer>Personal workspace</footer>
+    <footer>
+      <details class="personal-tools">
+        <summary>כלים אישיים</summary>
+        <a class="personal-link" href="https://github.com/itamarkin/neuro-assessment/blob/main/NeuroAssessment-0.6.0-alpha.html" target="_blank" rel="noopener noreferrer">Neuro Assessment ↗</a>
+      </details>
+    </footer>
   </main>
 </body>
 </html>
